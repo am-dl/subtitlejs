@@ -1,0 +1,18 @@
+{
+  "name": "subtitlejs",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "description": "Extracts CEA-608 captions from MP4 video.",
+  "files": [
+    "index.js",
+    "cea608.js",
+    "sei.js",
+    "mp4.js",
+    "mp4-read.js",
+    "srt.js",
+    "README.md"
+  ],
+  "license": "MIT"
+}
